@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: rgb(0, 31, 63);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: transparent;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fefefe;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+    padding: 0 60px 40px;
+}
+
+/* Hero Section */
+.hero {
+    margin-bottom: 40px;
+}
+
+.hero-content {
+    background: rgb(58, 109, 140);
+    border-radius: 30px;
+    padding: 60px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fcf8f8;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #d8d5d5;
+}
+
+.cta-button {
+    background: rgb(234, 216, 177);
+    color: rgb(23, 22, 22);
+    border: none;
+    padding: 14px 32px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(21, 5, 100, 0.4);
+}
+
+/* Features Section */
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.feature-card p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.feature-card ul {
+    list-style: none;
+}
+
+.feature-card ul li {
+    font-size: 15px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Feature Card Variants */
+.feature-card.light {
+    background-color: rgb(106, 154, 176);
+    color: #f8f5f5;
+}
+
+.feature-card.medium {
+    background: rgb(106, 154, 176);
+    color: #eeebeb;
+}
+
+.feature-card.dark {
+    background: rgb(106, 154, 176);
+    color: rgb(33, 33, 33);
+}
+
+/* Join Buttons */
+.join-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.join-btn {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #000;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.join-btn:hover {
+    background-color: rgba(255, 255, 255, 1);
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, #c9aed1, #b8a8c9);
+    padding: 25px 60px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    transition: opacity 0.3s;
+}
+
+.footer a:hover {
+    opacity: 0.7;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+    
+    .navbar,
+    main,
+    .footer {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .hero-content {
+        padding: 40px 30px;
+    }
+    
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}

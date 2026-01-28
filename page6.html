@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Brand Profile - CreConnect</title>
+    <link rel="stylesheet" href="page6.css">
+</head>
+
+<body>
+    <div class="layout">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">C</div>
+                <span>CreConnect</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🏠</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🔍</span>
+                    <span>Search Creators</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📢</span>
+                    <span>Campaigns</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">💬</span>
+                    <span>Messages</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⭐</span>
+                    <span>Collab Request</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </a>
+            </nav>
+        </aside>
+
+
+        <main class="main-content">
+            <div class="settings-container">
+
+                <div class="settings-tabs">
+                    <div class="settings-header">
+                        
+                        <h2>⚙️Settings</h2>
+
+                        <button class="logout-btn">Log out</button>
+                    </div>
+                    <nav class="tabs-nav">
+
+
+                    </nav>
+                </div>
+
+                <div class="profile-content">
+                    <h1 class="page-title">Brand Profile</h1>
+
+                    <div class="profile-form">
+                        <div class="form-main">
+                            <h3 class="section-title">Edit Information</h3>
+
+                            <div class="form-group">
+                                <label for="brandName">User Name</label>
+                                <input type="text" id="brandName" class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="websiteUrl">Discription</label>
+                                <input type="url" id="websiteUrl" class="form-input">
+                            </div>
+
+
+
+                            <div class="form-group">
+                                <label for="industry">City</label>
+                                <select id="industry" class="form-select">
+                                    <option value="">Select City</option>
+                                    <option value="fashion">Karachi</option>
+                                    <option value="tech">Lahore</option>
+                                    <option value="food">Islamabad</option>
+                                    <option value="beauty">Pindi</option>
+                                    <option value="fitness">Sialkot</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-sidebar">
+                            <div class="logo-section">
+                                <h3 class="section-title">Logo</h3>
+                                <div class="logo-upload">
+                                    <div class="logo-placeholder">
+                                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                            <circle cx="30" cy="30" r="28" stroke="white" stroke-width="4" />
+                                            <circle cx="30" cy="22" r="8" fill="white" />
+                                            <path d="M12 48C12 38 20 32 30 32C40 32 48 38 48 48" fill="white" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button class="btn-save">Upload</button>
+                                </div>
+                            </div>
+
+                            <div class="address-section">
+                                <h3 class="section-title">Change Password</h3>
+                                <div class="form-group">
+                                    <input type="text" placeholder="Current Password" class="form-input-small">
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" placeholder="New Password" class="form-input-small">
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" placeholder="Country" class="form-input-small">
+                                </div>
+                                <div class="address-row">
+                                    <input type="text" placeholder="ZIP Code" class="form-input-small">
+                                    <input type="text" placeholder="Province" class="form-input-small">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="btn-save">Save</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

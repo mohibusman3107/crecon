@@ -1,0 +1,469 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: rgb(0, 31, 63);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 230px;
+    padding: 24px 18px;
+    background: rgb(58, 109, 140);
+    box-shadow: 4px 0 18px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+      position: sticky;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 40px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #f9f5f5;
+}
+
+.logo-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.nav-item:hover {
+    background: rgba(0, 0, 0, 0.08);
+    transform: translateX(2px);
+}
+
+.nav-item.active {
+    background: rgba(0, 0, 0, 0.15);
+    color: #e2e2e2;
+    font-weight: 500;
+}
+
+.nav-icon {
+    font-size: 16px;
+}
+/* Main Content Styles */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    overflow-x: hidden;
+}
+
+/* Content Header */
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.content-header h1 {
+    font-size: 42px;
+    font-weight: bold;
+    color: white;
+}
+
+.btn-reminders {
+    background: rgb(106, 154, 176);
+    color: #fff;
+    border: 2px solid rgb(238, 232, 238);
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-reminders:hover {
+    border-color: rgb(24, 94, 127);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+    transform: translateY(-2px);
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    color: #000;
+    transition: color 0.3s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.tab:hover {
+    color: #6b21a8;
+}
+
+.tab.active {
+    color: #6b21a8;
+    font-weight: 600;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #6b21a8;
+}
+
+/* Campaigns Grid */
+.campaigns-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: 25px;
+}
+
+.campaigns-grid :hover{
+     border-color: #670286;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+    transform: translateY(-2px);
+}
+
+
+
+.campaign-card {
+   background: rgb(234, 216, 177);
+    border: 2px solid  #f1eef2 ;
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+}
+
+.campaign-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: rgb(49, 48, 48);
+}
+
+/* Badge Styles */
+.badge {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.badge-pending {
+    background: #fde047;
+    color: #000;
+}
+
+.badge-accepted {
+    background: #4ade80;
+    color: #000;
+}
+
+.badge-completed {
+    background: #3b82f6;
+    color: #fff;
+}
+
+/* Campaign Info Section */
+.campaign-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 20px;
+    color: rgb(108, 105, 105);
+}
+
+.budget-section {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.budget-label {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.budget-amount {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.btn-view-details {
+    background: #8014a0;
+    border: 2px solid #000;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    color: white;
+}
+
+.btn-view-details:hover {
+    background : #9705c4;
+}
+
+/* Creator Info */
+.creator-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.creator-avatar {
+    width: 40px;
+    height: 40px;
+    background: #000;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.creator-name {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1200px) {
+    .campaigns-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 30px;
+    }
+
+    .content-header h1 {
+        font-size: 36px;
+    }
+}
+
+/* Mobile & Tablet - Sidebar on Top */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 16px 20px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .logo {
+        margin-bottom: 0;
+        font-size: 18px;
+    }
+
+    .logo-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+        border-width: 2px;
+    }
+
+    .nav-menu {
+        flex-direction: row;
+        gap: 4px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-item {
+        padding: 8px 12px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        font-size: 14px;
+    }
+
+    .nav-item:hover {
+        transform: none;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .content-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .content-header h1 {
+        font-size: 28px;
+    }
+
+    .btn-reminders {
+        width: 100%;
+        padding: 12px 24px;
+    }
+
+    .tabs {
+        gap: 20px;
+    }
+
+    .tab {
+        font-size: 15px;
+    }
+
+    .campaigns-grid {
+        gap: 20px;
+    }
+
+    .campaign-card {
+        padding: 20px;
+    }
+
+    .campaign-title {
+        font-size: 24px;
+    }
+
+    .campaign-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .btn-view-details {
+        width: 100%;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .sidebar {
+        padding: 12px 16px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .logo-icon {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .nav-item {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+    .main-content {
+        padding: 16px;
+    }
+
+    .content-header h1 {
+        font-size: 24px;
+    }
+
+    .btn-reminders {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .tabs {
+        gap: 15px;
+    }
+
+    .tab {
+        font-size: 14px;
+        padding: 10px 0;
+    }
+
+    .campaign-card {
+        padding: 16px;
+    }
+
+    .campaign-title {
+        font-size: 20px;
+    }
+
+    .badge {
+        font-size: 12px;
+        padding: 6px 16px;
+    }
+
+    .budget-label {
+        font-size: 14px;
+    }
+
+    .budget-amount {
+        font-size: 20px;
+    }
+
+    .btn-view-details {
+        padding: 8px 20px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreConnect - Chat</title>
+    <link rel="stylesheet" href="page19.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+       <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">C</div>
+                <span>CreConnect</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item ">
+                    <span class="nav-icon">🏠</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🔍</span>
+                    <span>Search Creators</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📢</span>
+                    <span>Campaigns</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">💬</span>
+                    <span>Messages</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⭐</span>
+                    <span>Collab Request</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Chat Space -->
+        <main class="chat-space">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar-header">BX</div>
+                    <div>
+                        <h2>Irfan Junejo</h2>
+                        <span class="status">Active now</span>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <button class="action-btn">📞</button>
+                    <button class="action-btn">ℹ️</button>
+                </div>
+            </div>
+            
+            <div class="empty-chat-container">
+                <div class="chat-prompt">
+                    <p>Start your conversation with Irfan</p>
+                </div>
+            </div>
+
+            <div class="message-input-container">
+                <button class="attach-btn">📎</button>
+                <input type="text" class="message-input" id="messageInput" placeholder="Type your message here..." />
+                <button class="send-btn" id="sendBtn">Send</button>
+            </div>
+        </main>
+
+        <!-- Recent Chats -->
+        <aside class="recent-chats">
+            <div class="recent-header">
+                <h2>Recent Chats</h2>
+                <button class="new-chat-btn">+</button>
+            </div>
+            <div class="chat-list">
+                <div class="chat-item active">
+                    <div class="chat-avatar">BX</div>
+                    <div class="chat-info">
+                        <h3>Moorro</h3>
+                        <p>Click to start chatting</p>
+                    </div>
+                    <span class="chat-time">now</span>
+                </div>
+                <div class="chat-item">
+                    <div class="chat-avatar">A</div>
+                    <div class="chat-info">
+                        <h3>Alice Cooper</h3>
+                        <p>Thanks for the mention!</p>
+                    </div>
+                    <span class="chat-time">1h</span>
+                </div>
+                <div class="chat-item">
+                    <div class="chat-avatar">FM</div>
+                    <div class="chat-info">
+                        <h3> Maven Boy</h3>
+                        <p>When can we schedule the shoot?</p>
+                    </div>
+                    <span class="chat-time">3h</span>
+                </div>
+                <div class="chat-item">
+                    <div class="chat-avatar">TB</div>
+                    <div class="chat-info">
+                        <h3>Tech Go</h3>
+                        <p>Product arrived, looks great!</p>
+                    </div>
+                    <span class="chat-time">5h</span>
+                </div>
+                <div class="chat-item">
+                    <div class="chat-avatar">SG</div>
+                    <div class="chat-info">
+                        <h3>Sarah Garcia</h3>
+                        <p>Can you send me the contract?</p>
+                    </div>
+                    <span class="chat-time">1d</span>
+                </div>
+                <div class="chat-item">
+                    <div class="chat-avatar">BC</div>
+                    <div class="chat-info">
+                        <h3>Beauty Farah</h3>
+                        <p>Your Product was amazing!</p>
+                    </div>
+                    <span class="chat-time">2d</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>

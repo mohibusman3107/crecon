@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>Collaboration Request - CreConnect</title>
+  <link rel="stylesheet" href="page14.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">C</span>
+        <span>CreConnect</span>
+      </div>
+      <nav class="nav">
+       
+            <nav class="nav-menu">
+                <a href="#" class="nav-item ">
+                    <span class="nav-icon">🏠</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🔍</span>
+                    <span>Search Creators</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📢</span>
+                    <span>Campaigns</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">💬</span>
+                    <span>Messages</span>
+                </a>
+                <a href="#" class="nav-item active" >
+                    <span class="nav-icon">⭐</span>
+                    <span>Collab Request</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Top Bar -->
+      
+
+      <!-- Collaboration Form Container -->
+      <div class="collab-container">
+        <div class="collab-card">
+          <h1 class="collab-title">Collaboration Request</h1>
+          
+          <div class="collab-icon">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="22" cy="18" r="10" fill="white"/>
+              <path d="M10 45C10 37 14 32 22 32C30 32 34 37 34 45" stroke="white" stroke-width="3" fill="none"/>
+              <circle cx="40" cy="15" r="8" fill="white"/>
+              <path d="M50 38C50 32 47 28 40 28C38 28 36 29 35 30" stroke="white" stroke-width="2.5" fill="none"/>
+              <circle cx="45" cy="25" r="4" fill="white"/>
+            </svg>
+          </div>
+
+          <form class="collab-form">
+            <div class="form-group">
+              <label for="brandName">Brand Name</label>
+              <input type="text" id="brandName" placeholder="Enter brand name">
+            </div>
+
+            <div class="form-group">
+              <label for="collabType">Type of Collaboration</label>
+              <input type="text" id="collabType" placeholder="e.g., Sponsored Post, Product Review">
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Budget (USD)</label>
+              <input type="text" id="budget" placeholder="Enter your budget">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <input type="text" id="message" placeholder="Brief description of collaboration">
+            </div>
+
+            <button type="submit" class="btn-submit">Send Request</button>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

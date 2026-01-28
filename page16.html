@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Notifications - CreConnect</title>
+    <link rel="stylesheet" href="page16.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">C</span>
+                <span class="logo-text">CreConnect</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🏠</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🔍</span>
+                    <span>Search Creators</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📢</span>
+                    <span>Campaigns</span>
+                </a>
+                <a href="#" class="nav-item ">
+                    <span class="nav-icon">💬</span>
+                    <span>Messages</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⭐</span>
+                    <span>Collab Request</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="notifications-panel">
+                <div class="notifications-header">
+                    <div class="header-title">
+                        <span class="notification-icon">📬</span>
+                        <h1>Reminders</h1>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-mark-read">Mark All as Read</button>
+                        <button class="btn-clear">Clear All</button>
+                    </div>
+                </div>
+
+                <div class="notifications-list">
+                    <div class="notification-card unread">
+                        <div class="notification-icon-wrapper briefcase">
+                            <span class="card-icon">💼</span>
+                        </div>
+                        <div class="notification-content">
+                            <h3 class="notification-title">Creator Priya sent a new collaboration Approval</h3>
+                            <p class="notification-description">Review the terms and respond</p>
+                            <span class="notification-time">2h ago</span>
+                        </div>
+                        <span class="unread-indicator"></span>
+                        <button class="btn-view">View</button>
+                    </div>
+
+                    <div class="notification-card">
+                        <div class="notification-icon-wrapper comment">
+                            <span class="card-icon">💬</span>
+                        </div>
+                        <div class="notification-content">
+                            <h3 class="notification-title">Laiba Gabol mentioned you in a comment</h3>
+                            <p class="notification-description">Check the collaboration discussion</p>
+                            <span class="notification-time">3h ago</span>
+                        </div>
+                        <button class="btn-view">View</button>
+                    </div>
+
+                    <div class="notification-card">
+                        <div class="notification-icon-wrapper alert">
+                            <span class="card-icon">🔔</span>
+                        </div>
+                        <div class="notification-content">
+                            <h3 class="notification-title">System Update: New features available</h3>
+                            <p class="notification-description">Learn about the latest changes</p>
+                            <span class="notification-time">5h ago</span>
+                        </div>
+                        <button class="btn-view">View</button>
+                    </div>
+
+                    <div class="notification-card">
+                        <div class="notification-icon-wrapper star">
+                            <span class="card-icon">🎨</span>
+                        </div>
+                        <div class="notification-content">
+                            <h3 class="notification-title">Creator requested approval</h3>
+                            <p class="notification-description">Approve the newly submitted project</p>
+                            <span class="notification-time">8h ago</span>
+                        </div>
+                        <button class="btn-view">View</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+     <script src="script.js"></script>
+</body>
+</html>

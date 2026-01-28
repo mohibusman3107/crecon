@@ -1,0 +1,536 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: rgb(0, 31, 63);
+    display: flex;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 230px;
+    padding: 24px 18px;
+    background: rgb(58, 109, 140);
+    box-shadow: 4px 0 18px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 40px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #f7f1f1;
+}
+
+.logo-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.nav-list:hover {
+    background: rgba(0, 0, 0, 0.08);
+    transform: translateX(2px);
+}
+
+.nav-list.active {
+    background: rgba(0, 0, 0, 0.15);
+    color: #e2e2e2;
+    font-weight: 500;
+}
+
+.nav-icon {
+    font-size: 16px;
+}
+
+/* Main Content Styles */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+.content-area {
+    padding: 48px 64px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Page Header */
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+.page-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 36px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.page-title {
+    color: rgb(247, 246, 248);
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.notification-btn {
+    background:rgb(234, 216, 177);
+    color: rgb(30, 29, 29);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-left: 900px;
+    width: 160px;
+}
+
+.notification-btn:hover {
+    background: rgb(238, 231, 216);
+}
+
+.send-request-btn {
+    background: rgb(234, 216, 177);
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 12px rgba(219, 112, 238, 0.3);
+}
+
+.send-request-btn:hover {
+    background: rgba(219, 112, 238, 0.9);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(219, 112, 238, 0.4);
+}
+
+/* Search Container */
+.search-container {
+    margin-bottom: 32px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 18px 24px;
+    border: none;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 16px;
+    color: #444;
+    outline: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s;
+}
+
+.search-input:focus {
+    background: rgba(240, 230, 245, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+/* Collaborations List */
+.campaigns-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: 25px;
+}
+
+.campaigns-grid :hover {
+    border-color: #670286;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+    transform: translateY(-2px);
+}
+
+
+
+.campaign-card {
+    background: rgb(234, 216, 177);
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+}
+
+.campaign-title {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: rgb(20, 20, 20);
+}
+
+/* Badge Styles */
+.badge {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.badge-pending {
+    background: #fde047;
+    color: #000;
+}
+
+.badge-accepted {
+    background: #4ade80;
+    color: #000;
+}
+
+.badge-completed {
+    background: #3b82f6;
+    color: #fff;
+}
+
+/* Campaign Info Section */
+.campaign-info {
+    display: flex;
+    justify-content: left;
+    align-items: flex-end;
+    margin-bottom: 20px;
+    color: rgb(74, 73, 73);
+    gap: 15px
+}
+
+.budget-section {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.budget-label {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.budget-amount {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.btn-view-details {
+    background: rgb(106, 154, 176);
+    border: 2px solid #e3dede;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    color: white;
+
+}
+
+.btn-view-details:hover {
+    background: rgb(24, 72, 94);
+}
+
+/* Creator Info */
+.creator-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.creator-avatar {
+    width: 40px;
+    height: 40px;
+    background: #000;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.creator-name {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+@media (max-width: 1200px) {
+    .campaigns-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive Design - Tablet */
+@media (max-width: 1024px) {
+    .content-area {
+        padding: 32px 40px;
+    }
+
+    .page-title {
+        font-size: 44px;
+    }
+
+    .notification-btn {
+        margin-left: auto;
+    }
+
+    .collaboration-card {
+        padding: 24px 28px;
+    }
+
+    .collaboration-actions {
+        gap: 24px;
+    }
+}
+
+/* Responsive Design - Mobile Landscape & Portrait */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 16px 18px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .logo {
+        margin-bottom: 0;
+        font-size: 16px;
+    }
+
+    .logo-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .nav {
+        flex-direction: row;
+        gap: 4px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-list {
+        padding: 8px 10px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    .nav-list:hover {
+        transform: none;
+    }
+
+    .content-area {
+        padding: 24px 20px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .page-title {
+        font-size: 32px;
+        text-align: left;
+    }
+
+    .notification-btn {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .send-request-btn {
+        width: 100%;
+        padding: 12px 24px;
+        font-size: 15px;
+    }
+
+    .search-input {
+        padding: 14px 18px;
+        font-size: 15px;
+    }
+
+    .collaboration-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .status-badge {
+        top: 20px;
+        left: 20px;
+        font-size: 13px;
+        padding: 5px 16px;
+    }
+
+    .brand-name {
+        font-size: 22px;
+    }
+
+    .collaboration-type {
+        font-size: 15px;
+    }
+
+    .collaboration-actions {
+        width: 100%;
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+
+    .price {
+        font-size: 24px;
+    }
+
+    .action-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .send-req-btn,
+    .view-details-btn {
+        width: 100%;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .sidebar {
+        padding: 12px 14px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    .nav {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .nav-list {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+
+    .content-area {
+        padding: 16px 12px;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .notification-btn {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+    .send-request-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .search-input {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+    .collaboration-card {
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .status-badge {
+        top: 16px;
+        left: 16px;
+        font-size: 12px;
+        padding: 4px 12px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    .collaboration-type {
+        font-size: 14px;
+    }
+
+    .price {
+        font-size: 20px;
+    }
+
+    .send-req-btn,
+    .view-details-btn {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 360px) {
+    .page-title {
+        font-size: 20px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .price {
+        font-size: 18px;
+    }
+}

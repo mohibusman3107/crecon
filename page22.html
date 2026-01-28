@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Creator - CreConnect</title>
+     <link rel="stylesheet" href="page22.css">
+</head>
+<body>
+     
+        <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">C</span>
+        <span class="logo-text">CreConnect</span>
+        
+      </div>
+
+      <nav class="nav">
+        <a href="#" class="nav-list ">
+          <span class="nav-icon">🏠</span>
+          <span>Home</span>
+        </a>
+        <a href="#" class="nav-list">
+          <span class="nav-icon">🔍</span>
+          <span>Find Brands</span>
+        </a>
+         <a href="#" class="nav-list">
+          <span class="nav-icon">📢</span>
+          <span>Collaboration</span>
+        </a>
+        <a href="#" class="nav-list">
+          <span class="nav-icon">💬</span>
+          <span>Responses</span>
+        </a>
+        <a href="#" class="nav-list active">
+          <span class="nav-icon">⭐</span>
+          <span>Profile</span>
+        </a>
+        <a href="#" class="nav-list ">
+          <span class="nav-icon">⚙️</span>
+          <span>Information</span>
+        </a>
+        
+      </nav>
+    </aside>
+    <div class="main-content">
+        <div class="report-header">
+            
+            <h1>Report Creator</h1>
+            <p>Help us understand what's happening with this account</p>
+        </div>
+
+        
+
+        <div class="report-content">
+            <h2 class="section-title">Why are you reporting this account?</h2>
+            
+            <div class="report-options">
+                <div class="report-option" onclick="selectOption(this)">
+                    <div class="option-radio">
+                        <div class="option-radio-inner"></div>
+                    </div>
+                    <div class="option-icon">👤</div>
+                    <div class="option-content">
+                        <h4>Pretending to be someone else</h4>
+                        <p>This account is impersonating another person or brand</p>
+                    </div>
+                </div>
+
+                <div class="report-option" onclick="selectOption(this)">
+                    <div class="option-radio">
+                        <div class="option-radio-inner"></div>
+                    </div>
+                    <div class="option-icon">🤖</div>
+                    <div class="option-content">
+                        <h4>Fake account</h4>
+                        <p>This account uses fake information or automated behavior</p>
+                    </div>
+                </div>
+
+                <div class="report-option" onclick="selectOption(this)">
+                    <div class="option-radio">
+                        <div class="option-radio-inner"></div>
+                    </div>
+                    <div class="option-icon">💬</div>
+                    <div class="option-content">
+                        <h4>Posting inappropriate content</h4>
+                        <p>Content violates community guidelines or terms of service</p>
+                    </div>
+                </div>
+
+                <div class="report-option" onclick="selectOption(this)">
+                    <div class="option-radio">
+                        <div class="option-radio-inner"></div>
+                    </div>
+                    <div class="option-icon">⚠️</div>
+                    <div class="option-content">
+                        <h4>Harassment or bullying</h4>
+                        <p>This account is harassing or bullying others</p>
+                    </div>
+                </div>
+
+
+                <div class="report-option" onclick="selectOption(this)">
+                    <div class="option-radio">
+                        <div class="option-radio-inner"></div>
+                    </div>
+                    <div class="option-icon">📸</div>
+                    <div class="option-content">
+                        <h4>Intellectual property violation</h4>
+                        <p>Using copyrighted content without permission</p>
+                    </div>
+                </div>
+
+                <div class="report-option" onclick="selectOption(this)">
+                    <div class="option-radio">
+                        <div class="option-radio-inner"></div>
+                    </div>
+                    <div class="option-icon">🔞</div>
+                    <div class="option-content">
+                        <h4>Underage account holder</h4>
+                        <p>Account appears to belong to someone under 13 years old</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="submit-section">
+                <button class="submit-button" id="submitBtn" disabled onclick="submitReport()">Submit Report</button>
+                <button class="cancel-button" onclick="window.history.back()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let selectedOption = null;
+
+        function selectOption(element) {
+            const options = document.querySelectorAll('.report-option');
+            options.forEach(opt => opt.classList.remove('selected'));
+            
+            element.classList.add('selected');
+            selectedOption = element.querySelector('h4').textContent;
+            
+            document.getElementById('submitBtn').disabled = false;
+        }
+
+        function submitReport() {
+            if (selectedOption) {
+                alert(`Report submitted: ${selectedOption}\n\nThank you for helping keep CreConnect safe. We'll review this report shortly.`);
+                window.history.back();
+            }
+        }
+    </script>
+        <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Creator Profile</title>
+  <link rel="stylesheet" href="page5.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">C</span>
+        <span class="logo-text">CreConnect</span>
+      </div>
+
+      <nav class="nav">
+        <a href="#" class="nav-list">
+          <span class="nav-icon">🏠</span>
+          <span>Home</span>
+        </a>
+        <a href="#" class="nav-list">
+          <span class="nav-icon">🔍</span>
+          <span>Find Brands</span>
+        </a>
+         <a href="#" class="nav-list">
+          <span class="nav-icon">📢</span>
+          <span>Collaboration</span>
+        </a>
+        <a href="#" class="nav-list">
+          <span class="nav-icon">💬</span>
+          <span>Responses</span>
+        </a>
+        <a href="#" class="nav-list">
+          <span class="nav-icon">⭐</span>
+          <span>Profile</span>
+        </a>
+        <a href="#" class="nav-list active">
+          <span class="nav-icon">⚙️</span>
+          <span>Information</span>
+        </a>
+        
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="top-bar">
+        <h1 class="page-title">Creator Profile</h1>
+        
+        <button class="logout-btn">Log out</button>
+        
+      </header>
+
+      <section class="content">
+        <div class="left-panel">
+          <h2 class="section-title">Edit Information</h2>
+
+          <form class="form">
+            <div class="form-group">
+              <label for="name">User Name</label>
+              <input id="name" type="text" placeholder="Change your user name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Discription</label>
+              <input id="email" type="email" placeholder="Change your discription" />
+            </div>
+
+            <div class="form-group">
+              <label for="password">Change Password</label>
+              <input id="password" type="password" placeholder="Enter current password" />
+            </div>
+
+            <div class="form-group">
+              <label for="category"></label>
+              <div class="select-wrapper">
+                <select id="category">
+                  <option value="">New Password</option>
+                  <option>Gaming</option>
+                  <option>Education</option>
+                  <option>Vlogging</option>
+                  <option>Tech</option>
+                  <option>Lifestyle</option>
+                </select>
+                <span class="select-arrow">▾</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-save">Save</button>
+          </form>
+        </div>
+
+        <div class="right-panel">
+          <div class="profile-picture-card">
+            <h2 class="section-title">Profile Picture</h2>
+            <div class="profile-picture">
+              <div class="profile-circle">
+                <span>👤</span>
+              </div>
+              <button class="btn-upload" type="button">Upload</button>
+            </div>
+          </div>
+
+          <div class="platforms-card">
+            <h2 class="section-title">Platforms</h2>
+            <ul class="platform-list">
+              <li class="platform-item">
+                <div class="platform-info">
+                  <span class="platform-icon">▶️</span>
+                  <span>YouTube</span>
+                </div>
+                <span class="status status-ok">●</span>
+              </li>
+              <li class="platform-item">
+                <div class="platform-info">
+                  <span class="platform-icon">📸</span>
+                  <span>Instagram</span>
+                </div>
+                <span class="status status-ok">●</span>
+              </li>
+              <li class="platform-item">
+                <div class="platform-info">
+                  <span class="platform-icon">🎵</span>
+                  <span>TikTok</span>
+                </div>
+                <span class="status status-error">●</span>
+              </li>
+              <li class="platform-item">
+                <div class="platform-info">
+                  <span class="platform-icon">📘</span>
+                  <span>Facebook</span>
+                </div>
+                <span class="status status-ok">●</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

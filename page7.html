@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>CreConnect - Find Creators</title>
+    <link rel="stylesheet" href="page7.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">C</div>
+                <span>CreConnect</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+
+        <div class="main-content">
+            <aside class="sidebar">
+                <h2>Search Creators</h2>
+
+                <div class="filter-group">
+                    <label>Niche</label>
+                    <div class="select-wrapper">
+                        <select>
+                            <option>Beauty</option>
+                            <option>Fashion</option>
+                            <option>Gaming</option>
+                            <option>Tech</option>
+                            <option>Food</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Followers</label>
+                    <div class="range-slider">
+                        <input type="range" min="50" max="500" value="275" class="slider">
+                        <div class="range-values">
+                            <span>50k</span>
+                            <span>500k</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Engagement</label>
+                    <div class="range-slider">
+                        <input type="range" min="2.5" max="8.0" value="5.25" step="0.1" class="slider">
+                        <div class="range-values">
+                            <span>2.5%</span>
+                            <span>8.0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Budget</label>
+                    <div class="range-slider">
+                        <input type="range" min="0" max="50000" value="25000" step="1000" class="slider">
+                        <div class="range-values">
+                            <span>PKR 0</span>
+                            <span>PKR 50,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Platform</label>
+                    <div class="platform-checks">
+                        <label class="checkbox-item">
+                            <input type="checkbox" checked>
+                            <span>Instagram</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" checked>
+                            <span>TikTok</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" checked>
+                            <span>YouTube</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button class="search-btn">Search</button>
+            </aside>
+
+            <main class="content-area">
+                <div class="search-bar-container">
+                    <input type="text" class="search-bar" placeholder="Search Creators....">
+                    <button class="sort-btn">Sort <span>▼</span></button>
+                </div>
+
+                <div class="creators-grid">
+                    <div class="creator-card">
+                        <div class="creator-header">
+                            <div class="avatar"></div>
+                            <div class="creator-info">
+                                <h3>Laiba Khan</h3>
+                                <p>Fashion and Lifestyle Influencer</p>
+                            </div>
+                        </div>
+                        <div class="creator-stats">
+                            <span class="stat">355k Followers</span>
+                            <span class="stat">8.0% Engagement rate on</span>
+                        </div>
+                        <div class="creator-actions">
+                            <button class="btn btn-secondary">Save Profile</button>
+                            <button class="btn btn-secondary">View Profile</button>
+                            <button class="btn btn-primary">Send Offer</button>
+                        </div>
+                    </div>
+
+                    <div class="creator-card">
+                        <div class="creator-header">
+                            <div class="avatar"></div>
+                            <div class="creator-info">
+                                <h3>John Freak</h3>
+                                <p>Gaming</p>
+                            </div>
+                        </div>
+                        <div class="creator-stats">
+                            <span class="stat">301k Followers</span>
+                            <span class="stat">7.5%</span>
+                        </div>
+                        <div class="creator-actions">
+                            <button class="btn btn-secondary">View Profile</button>
+                            <button class="btn btn-primary">Send Offer</button>
+                        </div>
+                    </div>
+
+                    <div class="creator-card">
+                        <div class="creator-header">
+                            <div class="avatar"></div>
+                            <div class="creator-info">
+                                <h3>Ayesha Hussain</h3>
+                                <p>Beauty and Lifestyle Influencer</p>
+                            </div>
+                        </div>
+                        <div class="creator-stats">
+                            <span class="stat">255k Followers</span>
+                            <span class="stat">8.0% Engagement rate on</span>
+                        </div>
+                        <div class="creator-actions">
+                            <button class="btn btn-secondary">Save Profile</button>
+                            <button class="btn btn-secondary">View Profile</button>
+                            <button class="btn btn-primary">Send Offer</button>
+                        </div>
+                    </div>
+
+                    <div class="creator-card">
+                        <div class="creator-header">
+                            <div class="avatar"></div>
+                            <div class="creator-info">
+                                <h3>Syed Usman</h3>
+                                <p>Blogger</p>
+                            </div>
+                        </div>
+                        <div class="creator-stats">
+                            <span class="stat">200k Followers</span>
+                            <span class="stat">6.9%</span>
+                        </div>
+                        <div class="creator-actions">
+                            <button class="btn btn-secondary">View Profile</button>
+                            <button class="btn btn-primary">Send Offer</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
